@@ -11,7 +11,7 @@ Why? CORS and exposing URL/apikeys to client is not good.
 
 External requests can take a long time, therefore it should have a worker do them for us.
 
-### Polling Worker
+#### Polling Worker
 
 Fetch some data we need and send it to a socket.
 
